@@ -8,3 +8,4 @@
 - 6-multiple_permissions: adds execute to owner and group, and read to others, for hello
 - 7-everybody: adds execute permission to owner, group and others for hello
 - 8-James_Bond: sets no permissions for owner and group, and all permissions for others on hello
+- 9-John_Doe: sets the mode of hello to -rwxr-x-wx
