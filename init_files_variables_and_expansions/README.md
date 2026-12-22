@@ -14,3 +14,4 @@
 - 12-combinations: prints all combinations of two lowercase letters except oo
 - 13-print_float: prints NUM with two decimal places
 - 14-decimal_to_hexadecimal: converts DECIMAL from base 10 to base 16
+- 15-rot13: encodes and decodes text using rot13
