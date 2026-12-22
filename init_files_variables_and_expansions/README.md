@@ -15,3 +15,4 @@
 - 13-print_float: prints NUM with two decimal places
 - 14-decimal_to_hexadecimal: converts DECIMAL from base 10 to base 16
 - 15-rot13: encodes and decodes text using rot13
+- 16-odd: prints every other line starting with the first
