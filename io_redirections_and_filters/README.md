@@ -23,3 +23,4 @@
 - 21-reverse: reverses its input
 - 22-users_and_homes: displays all users and their home directories, sorted by users
 - 23-empty_casks: finds all empty files and directories, displays only their names
+- 24-gifs: lists all .gif files without extension, sorted case-insensitive
